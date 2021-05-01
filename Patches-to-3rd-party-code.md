@@ -25,8 +25,8 @@ After each update, we need to check if they were overwritten to reapply them.
 ### views_timelinejs
 
 * ~~[Fix rendering images when none are loaded](https://github.com/IMAGINARY/imaginary-web/commit/a88fb0bce9e5fe3232b4bcef1fe50aa5d7da0348) (official patch from the dev branch)~~
-* [Fix default font setting](https://github.com/IMAGINARY/imaginary-web/commit/80860c7fd2185180d5ad91b4c13dcacb36318557) ([submitted to maintainer](https://www.drupal.org/node/2531566))
-* [Extra fix requested by maintainer](https://github.com/IMAGINARY/imaginary-web/commit/19c0538d1f4c5bdde876f1d68cff9f69a1cebfcb) ([submitted to maintainer](https://www.drupal.org/node/2531566))
+* ~~[Fix default font setting](https://github.com/IMAGINARY/imaginary-web/commit/80860c7fd2185180d5ad91b4c13dcacb36318557) ([submitted to maintainer](https://www.drupal.org/node/2531566))~~
+* ~~[Extra fix requested by maintainer](https://github.com/IMAGINARY/imaginary-web/commit/19c0538d1f4c5bdde876f1d68cff9f69a1cebfcb) ([submitted to maintainer](https://www.drupal.org/node/2531566))~~
 
 ## Themes
 
